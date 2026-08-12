@@ -1,16 +1,29 @@
-## Hi there 👋
+## Tech Stack
 
-<!--
-**stribi/stribi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Languages**
+Java · SQL
 
-Here are some ideas to get you started:
+**Backend**
+Spring Boot · Spring Data JPA · Hibernate · REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend**
+React · CSS
+
+**Desktop**
+JavaFX · FXML
+
+**Databases**
+PostgreSQL
+
+**Testing**
+JUnit 5
+
+**Build & Tools**
+Maven · Git · GitHub
+
+**Software Engineering**
+OOP · Design Patterns · Dependency Injection · Clean Architecture · Unit Testing
+
+## Focus
+
+Java · Spring Boot · Full-Stack Development · AI-powered Applications
